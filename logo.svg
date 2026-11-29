@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Furniture for Living</title>
+  <desc id="desc">Professional furniture logo with a dining table and two chairs, no sofa and no house.</desc>
+  <rect width="900" height="300" rx="24" fill="#fbf8f1"/>
+  <g transform="translate(62 38)" fill="none" stroke="#24473c" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <!-- dining tabletop and legs -->
+    <path d="M25 121h276M57 121l18 111M269 121l-18 111"/>
+    <path d="M37 102h252" stroke-width="17"/>
+    <!-- left chair -->
+    <path d="M14 78V53c0-14 10-24 24-24s24 10 24 24v25M14 78h48M23 78v24M53 78v24" stroke-width="11"/>
+    <!-- right chair -->
+    <path d="M238 78V53c0-14 10-24 24-24s24 10 24 24v25M238 78h48M247 78v24M277 78v24" stroke-width="11"/>
+  </g>
+  <line x1="410" y1="78" x2="410" y2="222" stroke="#d5c3a3" stroke-width="2"/>
+  <text x="455" y="142" fill="#24473c" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="600" letter-spacing="1">Furniture</text>
+  <text x="458" y="194" fill="#8a6338" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="6">FOR LIVING</text>
+</svg>
